@@ -10,5 +10,4 @@ return {
     yellow = '#fdb8c7',
     blue = '#a157ac',
     magenta = '#d795cd',
-    cyan = '#eadff8',
 }
